@@ -183,7 +183,7 @@
     },
     "dependencies": {
         "bencoder": "^0.0.5",
-        "cross-spawn": "^6.0.6",
+        "cross-spawn": "^6.0.10",
         "jszip": "^3.8.0"
     },
     "repository": {
